@@ -233,3 +233,8 @@ body {
 .statistics-table td {
     font-size: 20px;
 }
+/* ebb: chapterNetworks styling for flex containers + svgs */
+.chapterData {border-style: ridge; border-color:indigo;}
+.svg-flex {display: flex; flex-wrap: wrap; gap: 2rem; align-items: flex-start; }
+.summaryChart { flex: 1 1 20rem; }
+figure.svg { flex: 1 1 28rem; max-width: 40rem; margin: 0; }
