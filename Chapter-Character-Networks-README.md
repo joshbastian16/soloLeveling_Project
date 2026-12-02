@@ -170,7 +170,7 @@ These variables are at the top of the stylesheet:
 
 ## AI-use statement
 
-**Tool:** Claude (Claude Opus 5.5, Anthropic), used through claude.ai in one chat session on 2026-12-01. The conversation is shared here: [link to shared chat].
+**Tool:** Claude (Claude Opus 5.5, Anthropic), used through claude.ai in one chat session on 2026-12-01. Here is [the conversation](https://claude.ai/share/1a28d09e-6025-4994-a0c0-11c684e2723f). 
 
 **What the humans did.** Elisa Beshero-Bondar (ebb) wrote the stage-1 stylesheet. It reads the chapter collection, counts each chapter's `@who` appearances, and outputs the HTML page with the summary tables. She came up with the visualization: nodes sized by appearances, placed on a polygon with one corner per character, joined by lines weighted by how often two characters share a page. She also decided to match names case-insensitively, and to build the SVG next to the table in the existing page.
 
