@@ -76,12 +76,12 @@
             <bubble type="speech" spNum="15" who="Others"> <unique ans="n"/>WAKE UP!!</bubble>
             <bubble type="speech" spNum="16" who="Others"> <unique ans="n"/>HEY!!</bubble>
             <bubble type="speech" spNum="17" who="Bak"> <unique ans="y" uniNum="2"/>YOU OKAY?</bubble>
-            <bubble type="speech" spNum="18" who="Kim"> <unique ans="y" uniNum="3"/>Y-YEAH... YOU?</bubble>
+            <bubble type="speech" spNum="18" who="Kim Sang-Shik"> <unique ans="y" uniNum="3"/>Y-YEAH... YOU?</bubble>
             <bubble type="speech" spNum="19" who="Bak"> <unique ans="n"/>I'M FINE.</bubble>
             <bubble type="speech" spNum="20" who="Others"> <unique ans="n"/>AHHHHHH!!!</bubble>
             <bubble type="speech" spNum="21" who="Bak"> <unique ans="n" />IT'S NOT JUST A FEW THAT DIED...</bubble>
-            <bubble type="speech" spNum="22" who="Kim"> <unique ans="n" />I BARELY DODGED IT. IF SUNG DIDN'T YELL OUT,</bubble>
-            <bubble type="speech" spNum="23" who="Kim"> <unique ans="n" />WE COULD'VE BEEN WIPED OUT.</bubble>
+            <bubble type="speech" spNum="22" who="Kim Sang-Shik"> <unique ans="n" />I BARELY DODGED IT. IF SUNG DIDN'T YELL OUT,</bubble>
+            <bubble type="speech" spNum="23" who="Kim Sang-Shik"> <unique ans="n" />WE COULD'VE BEEN WIPED OUT.</bubble>
             <bubble type="speech" spNum="24" who="Sung Jin-Woo"> <unique ans="n" />UGH...</bubble>
         </page>
         <pageBrk/>
@@ -137,7 +137,7 @@
         </page>
         <pageBrk/>
         <page pageNum="16">
-            <bubble type="speech" spNum="60" who="Kim"> <unique ans="y" uniNum="3"/>IS IT WORKING??</bubble>
+            <bubble type="speech" spNum="60" who="Kim Sang-Shik"> <unique ans="y" uniNum="3"/>IS IT WORKING??</bubble>
             <bubble type="speech" spNum="61" who="Bak"> <unique ans="y" uniNum="4"/>IT DOES LOOK LIKE HE'S MOVING SLOWER...</bubble>
             <bubble type="thought" thtNum="8" who="Sung Jin-Woo"> <unique ans="n"/>NO...!</bubble>
             <bubble type="speech" spNum="62" who="Others"> <unique ans="n"/>LIKE AN EAGLE FLAPPING ITS WINGS ABOVE,</bubble>

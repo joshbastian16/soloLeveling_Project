@@ -30,7 +30,7 @@
         <pageBrk/>
         <page pageNum="4">
             <bubble type="speech" spNum="12" who="Song Chi-Yul"> <unique ans="y" uniNum="5"/>LOOKS LIKE IT'S DONE!</bubble>
-            <bubble type="speech" spNum="13" who="Kim"> <unique ans="y" uniNum="6"/>MR. BAK, YOU'RE NOT DEAD YET, HUH?</bubble>
+            <bubble type="speech" spNum="13" who="Kim Sang-Shik"> <unique ans="y" uniNum="6"/>MR. BAK, YOU'RE NOT DEAD YET, HUH?</bubble>
             <bubble type="speech" spNum="14" who="Bak"> <unique ans="y" uniNum="7"/>HA, THIS IS A PIECE OF CAKE.</bubble>
             <bubble type="speech" spNum="15" who="Sung Jin-Woo"> <unique ans="n"/>......</bubble>
             <bubble type="thought" spNum="16" who="Ju-Hee"> <unique ans="n"/>JIN-WOO, DO YOU HAVE A REASON...</bubble>
@@ -75,7 +75,7 @@
         <pageBrk/>
         <page pageNum="10">
             <bubble type="speech" spNum="33" who="Song Chi-Yul"> <unique ans="n"/>AND NO COMPLAINING AFTER THE VOTE RESULTS.</bubble>
-            <bubble type="speech" spNum="34" who="Kim and Bak"> <unique ans="n"/>WE VOTE TO FIGHT.</bubble>
+            <bubble type="speech" spNum="34" who="Kim Sang-Shik and Bak"> <unique ans="n"/>WE VOTE TO FIGHT.</bubble>
             <bubble type="speech" spNum="35" who="Others"> <unique ans="n"/>NAH.</bubble>
             <bubble type="speech" spNum="36" who="Others"> <unique ans="n"/>I VOTE TO GO.</bubble>
             <bubble type="speech" spNum="37" who="Others"> <unique ans="n"/>I SAY NO.</bubble>

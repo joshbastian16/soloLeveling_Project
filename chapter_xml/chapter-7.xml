@@ -18,7 +18,7 @@
         </page>
         <pageBrk/>
         <page pageNum="3">
-            <bubble type="speech" spNum="5" who="Kim"> <unique ans="y" uniNum="2"/>RUN!!!</bubble>
+            <bubble type="speech" spNum="5" who="Kim Sang-Shik"> <unique ans="y" uniNum="2"/>RUN!!!</bubble>
             <bubble type="speech" spNum="6" who="Bak"> <unique ans="y" uniNum="3"/>HELP ME!</bubble>
             <bubble type="speech" spNum="7" who="Others"> <unique ans="n"/>GYAAAH!!!</bubble>
             <bubble type="speech" spNum="8" who="Others"> <unique ans="n"/>UUU... UU...</bubble>
@@ -37,8 +37,8 @@
             <bubble type="speech" spNum="13" who="Bak"> <unique ans="n"/>WHAT ARE YOU TALKING ABOUT... WE HAVE TO EARN MORE MONEY FOR THEIR SAKE...</bubble>
             <bubble type="thought" thtNum="4" who="Bak"> <unique ans="n"/>I'M FINALLY DETERMINED TO BE A FATHER OF TWO BUT THIS...!</bubble>
             <bubble type="speech" spNum="14" who="Bak"> <unique ans="n"/>OVER HERE SHOULD BE SAFE, RIGHT?</bubble>
-            <bubble type="speech" spNum="15" who="Kim"> <unique ans="n"/>MR. BAK!!! BEHIND YOU!!!</bubble>
-            <bubble type="speech" spNum="16" who="Kim"> <unique ans="n"/>TURN AROUND!</bubble>
+            <bubble type="speech" spNum="15" who="Kim Sang-Shik"> <unique ans="n"/>MR. BAK!!! BEHIND YOU!!!</bubble>
+            <bubble type="speech" spNum="16" who="Kim Sang-Shik"> <unique ans="n"/>TURN AROUND!</bubble>
         </page>
         <pageBrk/>
         <page pageNum="6">
@@ -87,9 +87,9 @@
         <page pageNum="12"></page>
         <pageBrk/>
         <page pageNum="13">
-            <bubble type="speech" spNum="26" who="Kim"> <unique ans="n"/>UUK...</bubble>
-            <bubble type="speech" spNum="27" who="Kim"> <unique ans="n"/>EUUK...</bubble>
-            <bubble type="speech" spNum="28" who="Kim"> <unique ans="n"/>YOU... BASTARD.</bubble>
+            <bubble type="speech" spNum="26" who="Kim Sang-Shik"> <unique ans="n"/>UUK...</bubble>
+            <bubble type="speech" spNum="27" who="Kim Sang-Shik"> <unique ans="n"/>EUUK...</bubble>
+            <bubble type="speech" spNum="28" who="Kim Sang-Shik"> <unique ans="n"/>YOU... BASTARD.</bubble>
         </page>
         <pageBrk/>
         <page pageNum="14">

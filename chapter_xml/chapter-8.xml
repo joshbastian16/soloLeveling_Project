@@ -19,20 +19,20 @@
             <bubble type="speech" spNum="5" who="Ju-Hee"> <unique ans="n"/>KHOFF</bubble>
             <bubble type="speech" spNum="6" who="Ju-Hee"> <unique ans="n"/>KHOFF</bubble>
             <bubble type="speech" spNum="7" who="Song Chi-Yul"> <unique ans="y" uniNum="3"/>DO YOU THINK HE'S GONNA BE OKAY?</bubble>
-            <bubble type="speech" spNum="8" who="Kim"> <unique ans="y" uniNum="4"/>LOOKS REAL BAD...</bubble>
+            <bubble type="speech" spNum="8" who="Kim Sang-Shik"> <unique ans="y" uniNum="4"/>LOOKS REAL BAD...</bubble>
             <bubble type="speech" spNum="9" who="Song Chi-Yul"> <unique ans="n"/>WELL, AT LEAST HE'S STILL ALIVE.</bubble>
-            <bubble type="speech" spNum="10" who="Kim"> <unique ans="n"/>WE STARTED THIS RAID WITH 17 MEMBERS, BUT THERE'S ONLY SIX OF US LEFT...</bubble>
+            <bubble type="speech" spNum="10" who="Kim Sang-Shik"> <unique ans="n"/>WE STARTED THIS RAID WITH 17 MEMBERS, BUT THERE'S ONLY SIX OF US LEFT...</bubble>
             <bubble type="speech" spNum="11" who="Song Chi-Yul"> <unique ans="n"/>OUT OF THOSE THAT ARE LEFT, TWO PEOPLE HAVE SUSTAINED SERIOUS INJURIES...</bubble>
         </page>
         <pageBrk/>
         <page pageNum="4">
-            <bubble type="speech" spNum="12" who="Kim"> <unique ans="n"/>I'M SORRY THAT YOU LOST YOUR ARM, BUT WE'RE IN THIS MESS BECAUSE OF THE RECKLESS DECISIONS YOU MADE AS THE PARTY LEADER.</bubble>
-            <bubble type="speech" spNum="13" who="Kim"> <unique ans="n"/>SONG... YOU MUST PREPARE TO TAKE RESPONSIBILITY FOR ALL OF THIS.</bubble>
+            <bubble type="speech" spNum="12" who="Kim Sang-Shik"> <unique ans="n"/>I'M SORRY THAT YOU LOST YOUR ARM, BUT WE'RE IN THIS MESS BECAUSE OF THE RECKLESS DECISIONS YOU MADE AS THE PARTY LEADER.</bubble>
+            <bubble type="speech" spNum="13" who="Kim Sang-Shik"> <unique ans="n"/>SONG... YOU MUST PREPARE TO TAKE RESPONSIBILITY FOR ALL OF THIS.</bubble>
             <bubble type="speech" spNum="14" who="Song Chi-Yul"> <unique ans="n"/>YOU'RE RIGHT...</bubble>
         </page>
         <pageBrk/>
         <page pageNum="5">
-            <bubble type="speech" spNum="15" who="Kim"> <unique ans="n"/>THAT BASTARD...! IS IT GOING TO ATTACK US AGAIN?!</bubble>
+            <bubble type="speech" spNum="15" who="Kim Sang-Shik"> <unique ans="n"/>THAT BASTARD...! IS IT GOING TO ATTACK US AGAIN?!</bubble>
             <caption type="information">BOOM</caption>
             <caption type="information">BOOM</caption>
             <caption type="information">BOOM</caption>
@@ -51,7 +51,7 @@
         <page pageNum="7"></page>
         <pageBrk/>
         <page pageNum="8">
-            <bubble type="speech" spNum="16" who="Kim"> <unique ans="n"/>WHAT... WHAT IS THAT?</bubble>
+            <bubble type="speech" spNum="16" who="Kim Sang-Shik"> <unique ans="n"/>WHAT... WHAT IS THAT?</bubble>
             <bubble type="speech" spNum="17" who="Sung Jin-Woo"> <unique ans="n"/>...AN ALTAR.</bubble>
             <bubble type="speech" spNum="18" who="Song Chi-Yul"> <unique ans="n"/>"AN ALTAR"?</bubble>
             <bubble type="speech" spNum="19" who="Sung Jin-Woo"> <unique ans="n"/>YES, LIKE THE ONES IN MYTHS.</bubble>
@@ -68,26 +68,26 @@
         </page>
         <pageBrk/>
         <page pageNum="10">
-            <bubble type="speech" spNum="25" who="Kim"> <unique ans="n"/>I MAY NOT BE THE SHARPEST TOOL IN THE SHED, BUT EVEN I GET THE GIST OF WHAT YOU'RE TRYING TO SAY RIGHT NOW.</bubble>
+            <bubble type="speech" spNum="25" who="Kim Sang-Shik"> <unique ans="n"/>I MAY NOT BE THE SHARPEST TOOL IN THE SHED, BUT EVEN I GET THE GIST OF WHAT YOU'RE TRYING TO SAY RIGHT NOW.</bubble>
             <caption type="information">VWOOM</caption>
-            <bubble type="speech" spNum="26" who="Kim"> <unique ans="n"/>SUNG, YOU'RE SAYING WE HAVE TO MAKE A SACRIFICIAL OFFERING, HUH?</bubble>
+            <bubble type="speech" spNum="26" who="Kim Sang-Shik"> <unique ans="n"/>SUNG, YOU'RE SAYING WE HAVE TO MAKE A SACRIFICIAL OFFERING, HUH?</bubble>
         </page>
         <pageBrk/>
         <page pageNum="11">
-            <bubble type="speech" spNum="27" who="Kim"> <unique ans="n"/>WHO WAS IT THAT DRAGGED ALL OF US HERE?</bubble>
-            <bubble type="speech" spNum="28" who="Kim"> <unique ans="n"/>IT WAS YOU, SONG CHI-YUL.</bubble>
-            <bubble type="speech" spNum="29" who="Kim"> <unique ans="n"/>I REMEMBER BAK HAPPILY BRAGGING ABOUT HIS WIFE BEFORE GOING ON THIS RAID, BUT HE ENDED UP GETTING SPLIT IN TWO...</bubble>
-            <bubble type="speech" spNum="30" who="Kim"> <unique ans="n"/>IT'S NOT JUST HIM. TEN OTHERS SUFFERED THE SAME FATE...</bubble>
-            <bubble type="speech" spNum="31" who="Kim"> <unique ans="n"/>YOU AGREED TO TAKE RESPONSIBILITY FOR ALL OF THIS EARLIER DIDN'T YOU?</bubble>
+            <bubble type="speech" spNum="27" who="Kim Sang-Shik"> <unique ans="n"/>WHO WAS IT THAT DRAGGED ALL OF US HERE?</bubble>
+            <bubble type="speech" spNum="28" who="Kim Sang-Shik"> <unique ans="n"/>IT WAS YOU, SONG CHI-YUL.</bubble>
+            <bubble type="speech" spNum="29" who="Kim Sang-Shik"> <unique ans="n"/>I REMEMBER BAK HAPPILY BRAGGING ABOUT HIS WIFE BEFORE GOING ON THIS RAID, BUT HE ENDED UP GETTING SPLIT IN TWO...</bubble>
+            <bubble type="speech" spNum="30" who="Kim Sang-Shik"> <unique ans="n"/>IT'S NOT JUST HIM. TEN OTHERS SUFFERED THE SAME FATE...</bubble>
+            <bubble type="speech" spNum="31" who="Kim Sang-Shik"> <unique ans="n"/>YOU AGREED TO TAKE RESPONSIBILITY FOR ALL OF THIS EARLIER DIDN'T YOU?</bubble>
         </page>
         <pageBrk/>
         <page pageNum="12">
-            <bubble type="speech" spNum="32" who="Kim"> <unique ans="n"/>OF THIS EARLIER, DIDN'T YOU?</bubble>
+            <bubble type="speech" spNum="32" who="Kim Sang-Shik"> <unique ans="n"/>OF THIS EARLIER, DIDN'T YOU?</bubble>
             <bubble type="speech" spNum="33" who="Sung Jin-Woo"> <unique ans="n"/>THEN I WANT YOU TO PROVE IT TO US RIGHT NOW.</bubble>
-            <bubble type="speech" spNum="34" who="Sung Jin-Woo"> <unique ans="n"/>MR. KIM...</bubble>
-            <bubble type="speech" spNum="35" who="Kim"> <unique ans="n"/>THAT'S...</bubble>
-            <bubble type="speech" spNum="36" who="Kim"> <unique ans="n"/>YOU KEEP YOUR MOUTH SHUT AND STAY OUT OF THIS!</bubble>
-            <bubble type="speech" spNum="37" who="Song Chi-Yul"> <unique ans="n"/>KIM IS RIGHT. I HAVE TO TAKE RESPONSIBILITY.</bubble>
+            <bubble type="speech" spNum="34" who="Sung Jin-Woo"> <unique ans="n"/>MR. Kim Sang-Shik...</bubble>
+            <bubble type="speech" spNum="35" who="Kim Sang-Shik"> <unique ans="n"/>THAT'S...</bubble>
+            <bubble type="speech" spNum="36" who="Kim Sang-Shik"> <unique ans="n"/>YOU KEEP YOUR MOUTH SHUT AND STAY OUT OF THIS!</bubble>
+            <bubble type="speech" spNum="37" who="Song Chi-Yul"> <unique ans="n"/>Kim Sang-Shik IS RIGHT. I HAVE TO TAKE RESPONSIBILITY.</bubble>
             <bubble type="speech" spNum="38" who="Song Chi-Yul"> <unique ans="n"/>PUT THAT SWORD AWAY. I WANT TO WALK TO THE ALTAR MYSELF</bubble>
         </page>
         <pageBrk/>
@@ -100,8 +100,8 @@
         </page>
         <pageBrk/>
         <page pageNum="14">
-            <bubble type="speech" spNum="40" who="Kim"> <unique ans="n"/>WHAT THE...!</bubble>
-            <bubble type="speech" spNum="41" who="Kim"> <unique ans="n"/>WHAT'S HAPPENING?</bubble>
+            <bubble type="speech" spNum="40" who="Kim Sang-Shik"> <unique ans="n"/>WHAT THE...!</bubble>
+            <bubble type="speech" spNum="41" who="Kim Sang-Shik"> <unique ans="n"/>WHAT'S HAPPENING?</bubble>
             <bubble type="speech" spNum="42" who="Song Chi-Yul"> <unique ans="n"/>HEY,SUNG! DID I DO SOMETHING WRONG?</bubble>
         </page>
         <pageBrk/>
@@ -148,14 +148,14 @@
         <pageBrk/>
         <page pageNum="22">
             <bubble type="speech" spNum="57" who="Song Chi-Yul"> <unique ans="n"/>THE DOORS OPENED?!</bubble>
-            <bubble type="speech" spNum="58" who="Kim"> <unique ans="n"/>WHAT THE?!</bubble>
+            <bubble type="speech" spNum="58" who="Kim Sang-Shik"> <unique ans="n"/>WHAT THE?!</bubble>
         </page>
         <pageBrk/>
         <page pageNum="23">
             <bubble type="thought" thtNum="8" who="Sung Jin-Woo"> <unique ans="n"/>WHAT'S GOING ON?!</bubble>
             <bubble type="thought" thtNum="9" who="Sung Jin-Woo"> <unique ans="n"/>ARE WE ALLOWED TO LEAVE?</bubble>
             <bubble type="thought" thtNum="10" who="Sung Jin-Woo"> <unique ans="n"/>NO, SOMETHING ELSE MIGHT HAPPEN...</bubble>
-            <bubble type="speech" spNum="58" who="Kim"> <unique ans="n"/>WHAT IS IT THIS TIME?!</bubble>
+            <bubble type="speech" spNum="58" who="Kim Sang-Shik"> <unique ans="n"/>WHAT IS IT THIS TIME?!</bubble>
             <bubble type="speech" spNum="59" who="Song Chi-Yul"> <unique ans="n"/>TH, THEY'RE WALKING TOWARD US</bubble>
             <bubble type="speech" spNum="60" who="Song Chi-Yul"> <unique ans="n"/>ALL OF THEM MOVED JUST NOW!</bubble>
         </page>

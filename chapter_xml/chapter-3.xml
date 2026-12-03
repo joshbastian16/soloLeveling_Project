@@ -45,7 +45,7 @@
         </page>
         <pageBrk/>
         <page pageNum="5">
-            <bubble type="speech" spNum="24" who="Kim"> <unique ans="y" uniNum="4"/>HEY... ISN'T THIS PLACE DANGEROUS?</bubble>
+            <bubble type="speech" spNum="24" who="Kim Sang-Shik"> <unique ans="y" uniNum="4"/>HEY... ISN'T THIS PLACE DANGEROUS?</bubble>
             <bubble type="speech" spNum="25" who="Bak"> <unique ans="y" uniNum="5"/>YEAH.</bubble>
             <bubble type="speech" spNum="26" who="Song Chi-Yul"> <unique ans="n"/>ARE YOU GOING TO RETURN EMPTY-HANDED AFTER COMING HERE?</bubble>
             <bubble type="speech" spNum="27" who="Song Chi-Yul"> <unique ans="n"/>WE COULD BE THE FIRST ONES TO ENTER THIS DUNGEON... THOSE WHO WANT TO LEAVE CAN GO. I'M GOING IN THERE ALONE IF I MUST.</bubble>
@@ -67,7 +67,7 @@
             <bubble type="speech" spNum="37" who="Others"> <unique ans="n"/>THEY'RE ALL HOLDING SOMETHING DIFFERENT. SOME OF THEM ARE EVEN HOLDING INSTRUMENTS.</bubble>
             <bubble type="speech" spNum="38" who="Others"> <unique ans="n"/>THERE'S QUITE A LOT OF THEM... IT FEELS SCARY SINCE THERE'S SO MANY.</bubble>
             <bubble type="speech" spNum="39" who="Sung Jin-Woo"> <unique ans="n"/>WOW...</bubble>
-            <bubble type="speech" spNum="40" who="Kim"> <unique ans="n"/>DOESN'T IT FEEL LIKE SOMEONE IS STARING AT YOU?</bubble>
+            <bubble type="speech" spNum="40" who="Kim Sang-Shik"> <unique ans="n"/>DOESN'T IT FEEL LIKE SOMEONE IS STARING AT YOU?</bubble>
             <bubble type="speech" spNum="41" who="Bak"> <unique ans="n"/>STOP SAYING SUCH NEGATIVE THINGS.</bubble>
             <bubble type="speech" spNum="42" who="Others"> <unique ans="n"/>WOW, LOOK AT THAT! IT'S HUGE!</bubble>
             <bubble type="speech" spNum="43" who="Others"> <unique ans="n"/>THAT'S NOT THE BOSS, RIGHT?</bubble>

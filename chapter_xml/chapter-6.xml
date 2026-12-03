@@ -19,7 +19,7 @@
       <page pageNum="3">
          <bubble type="thought" thtNum="2" who="Sung Jin-Woo"> <unique ans="n"/>I FINALLY UNDERSTAND THE MEANING OF THE FIRST COM-MANDMENT.</bubble>
          <bubble type="speech" spNum="4" who="Sung Jin-Woo"> <unique ans="n"/>EVERYONE!!! BOW DOWN TO THE STATUE!!!</bubble>
-         <bubble type="speech" spNum="5" who="Kim"> <unique ans="y" uniNum="3"/>SUNG JIN-WOO, HAVE YOU GONE MAD?!</bubble>
+         <bubble type="speech" spNum="5" who="Kim Sang-Shik"> <unique ans="y" uniNum="3"/>SUNG JIN-WOO, HAVE YOU GONE MAD?!</bubble>
          <bubble type="speech" spNum="6" who="Bak"> <unique ans="y" uniNum="4"/>WHAT ARE YOU TALKING ABOUT?!</bubble>
          <bubble type="speech" spNum="7" who="others"> <unique ans="n"/>HUH?</bubble>
          <bubble type="speech" spNum="8" who="Song Chi-Yul"> <unique ans="n"/>YOU FIGURED SOMETHING OUT, RIGHT?</bubble>
@@ -56,13 +56,13 @@
          <bubble type="thought" thtNum="11" who="Sung Jin-Woo"> <unique ans="n"/>HOW LONG...</bubble>
          <bubble type="thought" thtNum="12" who="Sung Jin-Woo"> <unique ans="n"/>HOW LONG DO WE HAVE TO DO THIS?</bubble>
          <bubble type="speech" spNum="16" who="Bak"> <unique ans="n"/>...LOOKS LIKE HE STOPPED ATTACKING.</bubble>
-         <bubble type="speech" spNum="17" who="Kim"> <unique ans="n"/>NO WAY...</bubble>
-         <bubble type="speech" spNum="18" who="Kim"> <unique ans="n"/>DON'T YOU THINK HE'S GOING TO TRY SOMETHING ELSE NOW?</bubble>
+         <bubble type="speech" spNum="17" who="Kim Sang-Shik"> <unique ans="n"/>NO WAY...</bubble>
+         <bubble type="speech" spNum="18" who="Kim Sang-Shik"> <unique ans="n"/>DON'T YOU THINK HE'S GOING TO TRY SOMETHING ELSE NOW?</bubble>
          <bubble type="speech" spNum="19" who="Bak"> <unique ans="n"/>IS EVERYTHING ACTUALLY GOING TO BE FINE NOW BECAUSE WE BOWED TO HIM?</bubble>
       </page>
       <pageBrk/>
       <page pageNum="9">
-         <bubble type="speech" spNum="20" who="Kim"> <unique ans="n"/>H-H-HEY!! IF YOU STAND UP LIKE THAT..!</bubble>
+         <bubble type="speech" spNum="20" who="Kim Sang-Shik"> <unique ans="n"/>H-H-HEY!! IF YOU STAND UP LIKE THAT..!</bubble>
          <bubble type="speech" spNum="21" who="Bak"> <unique ans="n"/>L-LOOK!</bubble>
          <bubble type="speech" spNum="22" who="Bak"> <unique ans="n"/>THE ATTACKS STOPPED!!</bubble>
          <bubble type="speech" spNum="23" who="Others"> <unique ans="n"/>IT'S TRUE!</bubble>
@@ -75,13 +75,13 @@
       </page>
       <pageBrk/>
       <page pageNum="10">
-         <bubble type="speech" spNum="28" who="Kim"> <unique ans="n"/>W-WAIT. IT'S NOT OVER YET???</bubble>
+         <bubble type="speech" spNum="28" who="Kim Sang-Shik"> <unique ans="n"/>W-WAIT. IT'S NOT OVER YET???</bubble>
          <bubble type="speech" spNum="29" who="Others"> <unique ans="n"/>AH... AH...</bubble>
          <bubble type="speech" spNum="30" who="Others"> <unique ans="n"/>NO...!</bubble>
       </page>
       <pageBrk/>
       <page pageNum="11">
-         <bubble type="speech" spNum="31" who="Kim"> <unique ans="n"/>DON'T TELL ME WE HAVE TO FACE HIM?</bubble>
+         <bubble type="speech" spNum="31" who="Kim Sang-Shik"> <unique ans="n"/>DON'T TELL ME WE HAVE TO FACE HIM?</bubble>
          <bubble type="speech" spNum="32" who="Song Chi-Yul"> <unique ans="n"/>SUNG!</bubble>
          <bubble type="speech" spNum="33" who="Song Chi-Yul"> <unique ans="n"/>SUNG JIN-WOO! DON'T YOU HAVE ANY OTHER PLANS?!</bubble>
          <bubble type="speech" spNum="34" who="Sung Jin-Woo"> <unique ans="n"/>EVEN IF YOU ASK ME...</bubble>
@@ -116,7 +116,7 @@
       </page>
       <pageBrk/>
       <page pageNum="15">
-         <bubble type="speech" spNum="53" who="Kim"> <unique ans="n"/>IS IT WORKING??</bubble>
+         <bubble type="speech" spNum="53" who="Kim Sang-Shik"> <unique ans="n"/>IS IT WORKING??</bubble>
          <bubble type="speech" spNum="54" who="Bak"> <unique ans="n"/>IT DOES LOOK LIKE HE'S MOVING SLOWER...</bubble>
          <bubble type="thought" thtNum="16" who="Sung Jin-Woo"><unique ans="n"/>NO...!</bubble>
          <bubble type="speech" spNum="55" who="Others"> <unique ans="n"/>LIKE AN EAGLE FLAPPING ITS WINGS ABOVE,</bubble>

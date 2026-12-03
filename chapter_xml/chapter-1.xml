@@ -44,17 +44,17 @@
             <caption type="narration" who="Sung Jin-Woo">I BARELY PAY MY SICK MOTHER’S MEDICAL BILLS WITH WHAT THE HUNTER’S GUILD PAYS ME.</caption>
             <caption  type="narration" who="Sung Jin-Woo">FOR A NORMAL PERSON WITH NO PARTICULAR TALENT, I HAD NO CHOICE BUT TO BECOME A HUNTER.</caption>
             <bubble type="speech" spNum="10" who="Salesperson"> <unique ans="y" uniNum="2"/>HERE, GOOD LUCK ON YOUR RAID TODAY.</bubble>
-            <bubble type="speech" spNum="11" who="Kim"> <unique ans="y" uniNum="3"/>THANKS~</bubble>
-            <bubble type="speech" spNum="12" who="Bak"> <unique ans="y" uniNum="4"/>HEY~ KIM!</bubble>
+            <bubble type="speech" spNum="11" who="Kim Sang-Shik"> <unique ans="y" uniNum="3"/>THANKS~</bubble>
+            <bubble type="speech" spNum="12" who="Bak"> <unique ans="y" uniNum="4"/>HEY~ Kim Sang-Shik!</bubble>
         </page>
         <pageBrk/>
         <page pageNum="6">
             <bubble type="speech" spNum="13" who="Bak"> <unique ans="n"/>IT'S BEEN A WHILE</bubble>
-            <bubble type="speech" spNum="14" who="Kim"> <unique ans="n"/>WAIT, BAK! WHAT ARE YOU DOING HERE?</bubble>
-            <bubble type="speech" spNum="15" who="Kim"> <unique ans="n"/>DIDN'T YOU LEAVE BECAUSE YOU DIDN;T WANT TO BECOME A HUNTER?</bubble>
+            <bubble type="speech" spNum="14" who="Kim Sang-Shik"> <unique ans="n"/>WAIT, BAK! WHAT ARE YOU DOING HERE?</bubble>
+            <bubble type="speech" spNum="15" who="Kim Sang-Shik"> <unique ans="n"/>DIDN'T YOU LEAVE BECAUSE YOU DIDN;T WANT TO BECOME A HUNTER?</bubble>
             <bubble type="speech" spNum="16" who="Bak"> <unique ans="n"/>WELL, MY WIFE IS PREGNANT WITH OUR SENCOND SON, HAHA....</bubble>
-            <bubble type="speech" spNum="17" who="Kim"> <unique ans="n"/>TRUE, THERE'S NOTHING LIKE A RAID TO EARN A FORTUNE.</bubble>
-            <caption  type="narration" who="Kim">It's not easy to live life</caption>
+            <bubble type="speech" spNum="17" who="Kim Sang-Shik"> <unique ans="n"/>TRUE, THERE'S NOTHING LIKE A RAID TO EARN A FORTUNE.</bubble>
+            <caption  type="narration" who="Kim Sang-Shik">It's not easy to live life</caption>
             <bubble type="speech" spNum="18" who="Bak"> <unique ans="n"/>I'M WORRIED... IT'S BEEN SO LONG THAT I MIGHT FALL BEHIND</bubble>
             <bubble type="speech" who="Bak"> <unique ans="n"/>MY SKILL WAS ALREADY BAD, AND IT WORSENED AFTER I TOOK A BREAK.</bubble>
             <bubble type="speech" spNum="19" who="Others"> <unique ans="n"/>YO~ SUNG! YOU ARRIVED!</bubble>
@@ -64,22 +64,22 @@
         <page pageNum="7">
             <bubble type="speech" spNum="21" who="Others"> <unique ans="n"/>IT'S COLD OUT THERE, ISN'T IT? GOOD JOB.</bubble>
             <bubble type="speech" spNum="22" who="Sung Jin-Woo"> <unique ans="n"/>HAHA, IT'S NOTHING... I'LL BE IN YOUR HANDS TODAY TOO.</bubble>
-            <bubble type="speech" spNum="23" who="Kim"> <unique ans="n"/>YO, SUNG! YOU EAT YET?</bubble>
-            <bubble type="speech" spNum="24" who="Sung Jin-Woo"> <unique ans="n"/>YEAH, MR.KIM SANG-SHIK. THANKS FOR WORRYING ABOUT ME.</bubble>
+            <bubble type="speech" spNum="23" who="Kim Sang-Shik"> <unique ans="n"/>YO, SUNG! YOU EAT YET?</bubble>
+            <bubble type="speech" spNum="24" who="Sung Jin-Woo"> <unique ans="n"/>YEAH, MR.Kim Sang-Shik SANG-SHIK. THANKS FOR WORRYING ABOUT ME.</bubble>
             <bubble type="speech" spNum="25" who="Bak"> <unique ans="n"/>THAT MAN, IS HE A POWERFUL HUNTER? EVERYONE'S HAPPY TO SEE HIM!</bubble>
-            <bubble type="speech" spNum="26" who="Kim"> <unique ans="n"/>HEHEHE... YOU WOULDN'T KNOW SINCE HE CAME RIGHT AFTER YOU QUIT. HIS NICKNAME IS...</bubble>
+            <bubble type="speech" spNum="26" who="Kim Sang-Shik"> <unique ans="n"/>HEHEHE... YOU WOULDN'T KNOW SINCE HE CAME RIGHT AFTER YOU QUIT. HIS NICKNAME IS...</bubble>
         </page>
         <pageBrk/>
         <page pageNum="8">
-            <bubble type="speech" spNum="27" who="Kim"> <unique ans="n"/>THE WORLD'S WEAKEST</bubble>
+            <bubble type="speech" spNum="27" who="Kim Sang-Shik"> <unique ans="n"/>THE WORLD'S WEAKEST</bubble>
             <bubble type="speech" spNum="28" who="Bak"> <unique ans="n"/>THE WORLD'S WEAKEST? NOT THE STRONGEST?</bubble>
-            <bubble type="speech" spNum="29" who="Kim"> <unique ans="n"/>I MEAN, HE’S WEAK ENOUGH TO GET HURT IN A E-RANK DUNGEON...</bubble>
+            <bubble type="speech" spNum="29" who="Kim Sang-Shik"> <unique ans="n"/>I MEAN, HE’S WEAK ENOUGH TO GET HURT IN A E-RANK DUNGEON...</bubble>
             <bubble type="speech" spNum="30" who="Bak"> <unique ans="n"/>IS HE ACTUALLY THE WEAKEST?</bubble>
-            <bubble type="speech" spNum="31" who="Kim"> <unique ans="n"/>YEAH, HE’S PROBABLY THE WEAKEST OF US ALL.</bubble>
+            <bubble type="speech" spNum="31" who="Kim Sang-Shik"> <unique ans="n"/>YEAH, HE’S PROBABLY THE WEAKEST OF US ALL.</bubble>
             <bubble type="speech" spNum="32" who="Bak"> <unique ans="n"/>IS HE ACTUALLY THE WEAKEST?</bubble>
-            <bubble type="speech" spNum="33" who="Kim"> <unique ans="n"/>SO THAT MEANS OUR DUNGEON WILL BE WEAK AS WELL SINCE HE CAME.</bubble>
+            <bubble type="speech" spNum="33" who="Kim Sang-Shik"> <unique ans="n"/>SO THAT MEANS OUR DUNGEON WILL BE WEAK AS WELL SINCE HE CAME.</bubble>
             <bubble type="speech" spNum="34" who="Bak"> <unique ans="n"/>AH... I SEE.</bubble>
-            <bubble type="speech" spNum="35" who="Kim"> <unique ans="n"/>HEY, HE MIGHT HEAR US. LET’S END IT FOR NOW, FU FU...</bubble>
+            <bubble type="speech" spNum="35" who="Kim Sang-Shik"> <unique ans="n"/>HEY, HE MIGHT HEAR US. LET’S END IT FOR NOW, FU FU...</bubble>
             <bubble type="thought" thtNum="7" who="Sung Jin-Woo"> <unique ans="n"/>I’VE BEEN HEARING YOU, OLD GEEZERS... HA...</bubble>
            <bubble type="speech" spNum="36" who="Sung Jin-Woo"> <unique ans="n"/>HI, MAY I HAVE A CUP OF COFFEE?</bubble>
             <bubble type="speech" spNum="37" who="Saleman"> <unique ans="n"/>AH, HUNTER SUNG WOO-JIN. I’M SORRY, ALL THE COFFEE RAN OUT JUST NOW...</bubble> 
@@ -118,7 +118,7 @@
         </page>
         <pageBrk/>
         <page pageNum="12">
-            <bubble type="speech" spNum="60" who="Kim"> <unique ans="n"/>MR. SONG, YOU’RE THE HIGHEST RANKED HERE! I’VE GOT NO PROBLEMS.</bubble>
+            <bubble type="speech" spNum="60" who="Kim Sang-Shik"> <unique ans="n"/>MR. SONG, YOU’RE THE HIGHEST RANKED HERE! I’VE GOT NO PROBLEMS.</bubble>
             <bubble type="speech" spNum="61" who="Bak"> <unique ans="n"/>WELL, IF IT’S MR. SONG, WE CAN TRUST HIM. IT’S BEEN A WHILE SINCE I’VE WITNESSED HIS SKILLS.</bubble>
             <bubble type="speech" spNum="62" who="Others"> <unique ans="n"/>ME TOO~~</bubble>
             <bubble type="speech" spNum="63" who="Others"> <unique ans="n"/>YEAH, I AGREE AS WELL.</bubble>
@@ -130,7 +130,7 @@
         </page>
         <pageBrk/>
         <page pageNum="13">
-            <bubble type="speech" spNum="68" who="Kim"> <unique ans="n"/>MR. SUNG, TRY NOT TO GET INJURED BEHIND US, OKAY?</bubble>
+            <bubble type="speech" spNum="68" who="Kim Sang-Shik"> <unique ans="n"/>MR. SUNG, TRY NOT TO GET INJURED BEHIND US, OKAY?</bubble>
             <bubble type="speech" spNum="69" who="Sung Jin-Woo"> <unique ans="n"/>HAHA... OKAY.</bubble>
             <bubble type="speech" spNum="70" who="JU-HEE"> <unique ans="n"/>LET's GO, JIN-WOO.</bubble>
             <bubble type="speech" spNum="71" who="Sung Jin-Woo"> <unique ans="n"/>OK, OK...</bubble>
