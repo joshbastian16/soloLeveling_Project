@@ -90,28 +90,28 @@
             <bubble type="thought" thtNum="8" who="Sung Jin-Woo"> <unique ans="n"/>NOT EVEN COFFEE... FEELS BAD, MAN.</bubble>
             <bubble type="speech" spNum="39" who="Saleman"> <unique ans="n"/>REALLY SORRY ABOUT THIS, HUNTER SUNG JIN-WOO.</bubble>
             <bubble type="speech" spNum="40" who="Sung Jin-Woo"> <unique ans="n"/>NO... IT’S FINE.</bubble>
-            <bubble type="speech" spNum="41" who="JU-HEE"> <unique ans="y" uniNum="5"/>AH! JIN-WOO! YOU'RE HURT AGAIN!!!</bubble>
+            <bubble type="speech" spNum="41" who="Lee Ju-Hee"> <unique ans="y" uniNum="5"/>AH! JIN-WOO! YOU'RE HURT AGAIN!!!</bubble>
             <bubble type="speech" spNum="42" who="Sung Jin-Woo"> <unique ans="n"/>OH, HI! LOOKS LIKE MISS JU-HEE IS ALSO ATTENDING THIS RAID?</bubble>
-            <bubble type="speech" spNum="43" who="JU-HEE"> <unique ans="n"/>OF COURSE! BUT THAT’S NOT THE PROBLEM! WHY IS YOUR FACE HURT AGAIN!?</bubble>
+            <bubble type="speech" spNum="43" who="Lee Ju-Hee"> <unique ans="n"/>OF COURSE! BUT THAT’S NOT THE PROBLEM! WHY IS YOUR FACE HURT AGAIN!?</bubble>
         </page>
         <pageBrk/>
         <page pageNum="10">
             <bubble type="speech" spNum="44" who="Sung Jin-Woo"> <unique ans="n"/>ODUNNO... IT JUST HAPPENED WHILE I WAS HUNTING, HAHA...</bubble>
-            <bubble type="speech" spNum="45" who="JU-HEE"> <unique ans="n"/>REALLY... WHAT ACTUALLY HAPPENED?</bubble>
-            <bubble type="speech" spNum="46" who="JU-HEE"> <unique ans="n"/>YOU EVEN WENT TO A HOSPITAL?</bubble>
+            <bubble type="speech" spNum="45" who="Lee Ju-Hee"> <unique ans="n"/>REALLY... WHAT ACTUALLY HAPPENED?</bubble>
+            <bubble type="speech" spNum="46" who="Lee Ju-Hee"> <unique ans="n"/>YOU EVEN WENT TO A HOSPITAL?</bubble>
             <bubble type="speech" spNum="47" who="Sung Jin-Woo"> <unique ans="n"/>YEAH...</bubble>
             <bubble type="speech" spNum="48" who="Sung Jin-Woo"> <unique ans="n"/>WE WERE IN A E-RANK DUNGEON AND I WAS THE ONLY ONE HURT.</bubble>
-            <bubble type="speech" spNum="49" who="JU-HEE"> <unique ans="n"/>HUH? HOW COULD THAT HAPPEN...</bubble>
+            <bubble type="speech" spNum="49" who="Lee Ju-Hee"> <unique ans="n"/>HUH? HOW COULD THAT HAPPEN...</bubble>
             <bubble type="speech" spNum="50" who="Sung Jin-Woo"> <unique ans="n"/>THE OTHERS WERE ALL HIGHER RANKED SO THEY DIDN’T EVEN BRING A HEALER.</bubble>
-            <bubble type="speech" spNum="51" who="JU-HEE"> <unique ans="n"/>EVEN SO, THEY REALLY DIDN’T BRING A HEALER JUST BECAUSE THEY WOULD BE SAFE?</bubble>
+            <bubble type="speech" spNum="51" who="Lee Ju-Hee"> <unique ans="n"/>EVEN SO, THEY REALLY DIDN’T BRING A HEALER JUST BECAUSE THEY WOULD BE SAFE?</bubble>
         </page>
         <pageBrk/>
         <page pageNum="11">
             <bubble type="speech" spNum="52" who="Sung Jin-Woo"> <unique ans="n"/>IT’S OKAY. IT’S ONLY BECAUSE I’M WEAK...</bubble>
             <bubble type="speech" spNum="53" who="Sung Jin-Woo"> <unique ans="n"/>I’M USED TO IT. MISS JU-HEE ALSO KNOWS THAT, RIGHT?</bubble>
-            <bubble type="speech" spNum="54" who="JU-HEE"> <unique ans="n"/>......</bubble>
+            <bubble type="speech" spNum="54" who="Lee Ju-Hee"> <unique ans="n"/>......</bubble>
             <bubble type="speech" spNum="55" who="Sung Jin-Woo"> <unique ans="n"/>WELL, LOOKS LIKE EVERYONE’S GETTING READY TO GO INTO THE GATE. LET’S GO AS WELL.</bubble>
-            <bubble type="speech" spNum="56" who="JU-HEE"> <unique ans="n"/>OK.</bubble>
+            <bubble type="speech" spNum="56" who="Lee Ju-Hee"> <unique ans="n"/>OK.</bubble>
             <bubble type="speech" spNum="57" who="SONG CHI-YUL"> <unique ans="y" uniNum="6"/>EVERYONE!</bubble>
             <bubble type="speech" spNum="58" who="SONG CHI-YUL"> <unique ans="n"/>WE’RE OFF TO GO HAPPY HUNTING SO I’M NOT REALLY QUALIFIED TO SAY THIS, BUT</bubble>
             <bubble type="speech" spNum="59" who="SONG CHI-YUL"> <unique ans="n"/>I’D LIKE TO BE THE PARTY LEADER FOR THIS RAID, IS THAT ALRIGHT WITH YOU PEOPLE?</bubble>
@@ -132,7 +132,7 @@
         <page pageNum="13">
             <bubble type="speech" spNum="68" who="Kim Sang-Shik"> <unique ans="n"/>MR. SUNG, TRY NOT TO GET INJURED BEHIND US, OKAY?</bubble>
             <bubble type="speech" spNum="69" who="Sung Jin-Woo"> <unique ans="n"/>HAHA... OKAY.</bubble>
-            <bubble type="speech" spNum="70" who="JU-HEE"> <unique ans="n"/>LET's GO, JIN-WOO.</bubble>
+            <bubble type="speech" spNum="70" who="Lee Ju-Hee"> <unique ans="n"/>LET's GO, JIN-WOO.</bubble>
             <bubble type="speech" spNum="71" who="Sung Jin-Woo"> <unique ans="n"/>OK, OK...</bubble>
             <bubble type="speech" spNum="72" who="Sung Jin-Woo"> <unique ans="n"/>I'M GONNA TRY MY BEST TODAY!!</bubble>
         </page>

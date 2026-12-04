@@ -36,25 +36,25 @@
                 LEAVE.</bubble>
             <bubble type="speech" spNum="9" who="Song Chi-Yul">
                 <unique ans="n"/>MISS JU-HEE, COULD YOU HELP MR. SUNG?</bubble>
-            <bubble type="speech" spNum="10" who="Ju-Hee">
+            <bubble type="speech" spNum="10" who="Lee Ju-Hee">
                 <unique ans="y" uniNum="3"/>Y-YES!</bubble>
         </page>
         <pageBrk/>
         <page pageNum="4">
-            <bubble type="speech" spNum="11" who="Ju-Hee">
+            <bubble type="speech" spNum="11" who="Lee Ju-Hee">
                 <unique ans="n"/>AH...</bubble>
-            <bubble type="speech" spNum="12" who="Ju-Hee">
+            <bubble type="speech" spNum="12" who="Lee Ju-Hee">
                 <unique ans="n"/>WHAT...</bubble>
-            <bubble type="speech" spNum="13" who="Ju-Hee">
+            <bubble type="speech" spNum="13" who="Lee Ju-Hee">
                 <unique ans="n"/>WHAT,</bubble>
-            <bubble type="speech" spNum="14" who="Ju-Hee">
+            <bubble type="speech" spNum="14" who="Lee Ju-Hee">
                 <unique ans="n"/>WHAT?</bubble>
         </page>
         <pageBrk/>
         <page pageNum="5">
-            <bubble type="speech" spNum="15" who="Ju-Hee">
+            <bubble type="speech" spNum="15" who="Lee Ju-Hee">
                 <unique ans="n"/>MY LEGS...</bubble>
-            <bubble type="speech" spNum="16" who="Ju-Hee">
+            <bubble type="speech" spNum="16" who="Lee Ju-Hee">
                 <unique ans="n"/>THEY WON'T MOVE!</bubble>
             <bubble type="speech" spNum="17" who="Song Chi-Yul">
                 <unique ans="n"/>IT MUST BE MANA EXHAUSTION.</bubble>
@@ -75,7 +75,7 @@
         <page pageNum="6">
             <bubble type="speech" spNum="24" who="Song Chi-Yul">
                 <unique ans="n"/>......</bubble>
-            <bubble type="speech" spNum="25" who="Ju-Hee">
+            <bubble type="speech" spNum="25" who="Lee Ju-Hee">
                 <unique ans="n"/>NO! JIN-WOO... I'D RATHER STAY...</bubble>
             <bubble type="speech" spNum="26" who="Sung Jin-Woo">
                 <unique ans="n"/>I PROMISED TO BUY YOU DINNER, DIDN'T I?</bubble>
@@ -86,7 +86,7 @@
         </page>
         <pageBrk/>
         <page pageNum="7">
-            <bubble type="speech" spNum="29" who="Ju-Hee">
+            <bubble type="speech" spNum="29" who="Lee Ju-Hee">
                 <unique ans="n"/>THIS ISN'T THE TIME FOR JOKES-</bubble>
             <bubble type="speech" spNum="30" who="Song Chi-Yul">
                 <unique ans="n"/>...SORRY, BUT THERE REALLY ISN'T ANY TIME LEFT.</bubble>

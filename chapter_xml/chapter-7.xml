@@ -100,9 +100,9 @@
         <pageBrk/>
         <page pageNum="15">
             <bubble type="thought" thtNum="21" who="Sung Jin-Woo"> <unique ans="n"/>WAIT! COULD IT BE THAT TWO PEOPLE CAN'T STAY UNDERNEATH THE SAME STATUE?</bubble>
-            <bubble type="speech" spNum="32" who="Ju-Hee"> <unique ans="y" uniNum="6"/>JIN-WOO...</bubble>
+            <bubble type="speech" spNum="32" who="Lee Ju-Hee"> <unique ans="y" uniNum="6"/>JIN-WOO...</bubble>
             <bubble type="speech" spNum="33" who="Sung Jin-Woo"> <unique ans="n"/>DON'T MOVE!! YOU'LL BE SAFE IF YOU STAY HERE!</bubble>
-            <bubble type="speech" spNum="34" who="Ju-Hee"> <unique ans="n"/>JIN-WOO!!!</bubble>
+            <bubble type="speech" spNum="34" who="Lee Ju-Hee"> <unique ans="n"/>JIN-WOO!!!</bubble>
         </page>
         <pageBrk/>
         <page pageNum="16">
@@ -114,7 +114,7 @@
         <page pageNum="17">
             <bubble type="speech" spNum="36" who="Sung Jin-Woo"> <unique ans="n"/>!!</bubble>
             <bubble type="thought" thtNum="24" who="Sung Jin-Woo"> <unique ans="n"/>IT WASN'T AN INSTRUMENT, BUT A SHIELD..</bubble>
-            <bubble type="speech" spNum="37" who="Ju-Hee"> <unique ans="n"/>KYAAAK!! JIN-WOO!!!!!!</bubble>
+            <bubble type="speech" spNum="37" who="Lee Ju-Hee"> <unique ans="n"/>KYAAAK!! JIN-WOO!!!!!!</bubble>
         </page>
         <pageBrk/>
         <page pageNum="18">
@@ -135,12 +135,12 @@
         </page>
         <pageBrk/>
         <page pageNum="20">
-            <bubble type="speech" spNum="40" who="Ju-Hee"> <unique ans="n"/>JIN-WOO, ARE YOU OKAY?!?</bubble>
+            <bubble type="speech" spNum="40" who="Lee Ju-Hee"> <unique ans="n"/>JIN-WOO, ARE YOU OKAY?!?</bubble>
             <bubble type="speech" spNum="41" who="Sung Jin-Woo"> <unique ans="n"/>YEAH, SO-SO...</bubble>
         </page>
         <pageBrk/>
         <page pageNum="21">
-            <bubble type="speech" spNum="42" who="Ju-Hee"> <unique ans="n"/>JIN-WOO, HOW AAAAAHHHH...!</bubble>
+            <bubble type="speech" spNum="42" who="Lee Ju-Hee"> <unique ans="n"/>JIN-WOO, HOW AAAAAHHHH...!</bubble>
             <bubble type="speech" spNum="43" who="Sung Jin-Woo"> <unique ans="n"/>HUH?</bubble>
             <bubble type="speech" spNum="44" who="Sung Jin-Woo"> <unique ans="n"/>OH...</bubble>
             <bubble type="speech" spNum="45" who="Sung Jin-Woo"> <unique ans="n"/>MY LEG...!</bubble>

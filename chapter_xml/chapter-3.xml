@@ -15,29 +15,29 @@
         <pageBrk/>
         <page pageNum="2">
             <bubble type="speech" spNum="5" who="Sung Jin-Woo"> <unique ans="y" uniNum="2"/>HEY... SORRY...</bubble>
-            <bubble type="speech" spNum="6" who="Ju-Hee"> <unique ans="y" uniNum="3"/>ABOUT WHAT.</bubble>
+            <bubble type="speech" spNum="6" who="Lee Ju-Hee"> <unique ans="y" uniNum="3"/>ABOUT WHAT.</bubble>
             <bubble type="speech" spNum="7" who="Sung Jin-Woo"> <unique ans="n"/>FORCIBLY COMING HERE AFTER I VOTED YES...</bubble>
-            <bubble type="speech" spNum="8" who="Ju-Hee"> <unique ans="n"/>I'M FINE SO YOU DON'T NEED TO WORRY ABOUT ME.</bubble>
+            <bubble type="speech" spNum="8" who="Lee Ju-Hee"> <unique ans="n"/>I'M FINE SO YOU DON'T NEED TO WORRY ABOUT ME.</bubble>
             <bubble type="speech" spNum="9" who="Sung Jin-Woo"> <unique ans="n"/>ARE YOU... REALLY OKAY?</bubble>
-            <bubble type="speech" spNum="10" who="Ju-Hee"> <unique ans="n"/>TO BE HONEST... NO. I AM DEFINITELY NOT OKAY.</bubble>
+            <bubble type="speech" spNum="10" who="Lee Ju-Hee"> <unique ans="n"/>TO BE HONEST... NO. I AM DEFINITELY NOT OKAY.</bubble>
        </page>
        <pageBrk/>
        <page pageNum="3">
-           <bubble type="speech" spNum="11" who="Ju-Hee"> <unique ans="n"/>ARE YOU INSANE?? JUST NOW IF YOU'D BEEN STABBED A LITTLE ABOVE, YOU WOULD'VE HAD A HOLE IN YOUR HEART!</bubble>
-           <bubble type="speech" spNum="12" who="Ju-Hee"> <unique ans="n"/>AND THAT'S NOT EVEN CONSIDERING YOUR ARMS AND LEGS!! EVEN THOUGH I BARELY HEALED THEM!!!</bubble>
-           <bubble type="speech" spNum="13" who="Ju-Hee"> <unique ans="n"/>WHAT EVEN MADE YOU SAY YES, HUH?? DID YOU ALSO HURT YOUR HEAD?!</bubble>
-           <bubble type="speech" spNum="14" who="Ju-Hee"> <unique ans="n"/>HUH?!?!</bubble>
+           <bubble type="speech" spNum="11" who="Lee Ju-Hee"> <unique ans="n"/>ARE YOU INSANE?? JUST NOW IF YOU'D BEEN STABBED A LITTLE ABOVE, YOU WOULD'VE HAD A HOLE IN YOUR HEART!</bubble>
+           <bubble type="speech" spNum="12" who="Lee Ju-Hee"> <unique ans="n"/>AND THAT'S NOT EVEN CONSIDERING YOUR ARMS AND LEGS!! EVEN THOUGH I BARELY HEALED THEM!!!</bubble>
+           <bubble type="speech" spNum="13" who="Lee Ju-Hee"> <unique ans="n"/>WHAT EVEN MADE YOU SAY YES, HUH?? DID YOU ALSO HURT YOUR HEAD?!</bubble>
+           <bubble type="speech" spNum="14" who="Lee Ju-Hee"> <unique ans="n"/>HUH?!?!</bubble>
            <bubble type="thought" thtNum="1" who="Sung Jin-Woo"> <unique ans="n"/>TRUE... I'M ONLY ALIVE BECAUSE MISS JU-HEE IS A B-RANK HEALER. I'M IN HER DEBT YET AGAIN...</bubble>
            <bubble type="speech" spNum="15" who="Sung Jin-Woo"> <unique ans="n"/>SORRY...</bubble>
-           <bubble type="speech" spNum="16" who="Ju-Hee"> <unique ans="n"/>ARE YOU SORRY?</bubble>
+           <bubble type="speech" spNum="16" who="Lee Ju-Hee"> <unique ans="n"/>ARE YOU SORRY?</bubble>
            <bubble type="speech" spNum="17" who="Sung Jin-Woo"> <unique ans="n"/>YES...</bubble>
-           <bubble type="speech" spNum="18" who="Ju-Hee"> <unique ans="n"/>IF YOU'RE THAT SORRY... HOW ABOUT TREATING ME TO SOME FOOD?</bubble>
+           <bubble type="speech" spNum="18" who="Lee Ju-Hee"> <unique ans="n"/>IF YOU'RE THAT SORRY... HOW ABOUT TREATING ME TO SOME FOOD?</bubble>
            <bubble type="speech" spNum="17" who="Sung Jin-Woo"> <unique ans="n"/>AH...</bubble>
        </page>
        <pageBrk/>
         <page pageNum="4">
             <bubble type="speech" spNum="18" who="Sung Jin-Woo"> <unique ans="n"/>......</bubble>
-            <bubble type="speech" spNum="19" who="Ju-Hee"> <unique ans="n"/>WHAT. YOU DON'T LIKE EATING WITH ME?</bubble>
+            <bubble type="speech" spNum="19" who="Lee Ju-Hee"> <unique ans="n"/>WHAT. YOU DON'T LIKE EATING WITH ME?</bubble>
             <bubble type="speech" spNum="20" who="Sung Jin-Woo"> <unique ans="n"/>NO! NO, OF COURSE NOT...</bubble>
             <bubble type="speech" spNum="21" who="Song Chi-Yul"> <unique ans="n"/>IT'S HERE!! THE BOSS ROOM!!</bubble>
             <bubble type="speech" spNum="22" who="Song Chi-Yul"> <unique ans="n"/>I'VE NEVER SEEN A ROOM WITH THIS TYPE OF DOOR BEFORE...</bubble>
@@ -92,10 +92,10 @@
         <pageBrk/>
         <page pageNum="10">
             <bubble type="speech" spNum="55" who="Song Chi-Yul"> <unique ans="n"/>SECOND, PRAISE THE LORD.</bubble>
-            <bubble type="speech" spNum="56" who="Ju-Hee"> <unique ans="n"/>H-HEY, JIN-WOO...</bubble>
-            <bubble type="speech" spNum="57" who="Ju-Hee"> <unique ans="n"/>TH... THERE... THE HUGE STATUE...</bubble>
+            <bubble type="speech" spNum="56" who="Lee Ju-Hee"> <unique ans="n"/>H-HEY, JIN-WOO...</bubble>
+            <bubble type="speech" spNum="57" who="Lee Ju-Hee"> <unique ans="n"/>TH... THERE... THE HUGE STATUE...</bubble>
             <bubble type="speech" spNum="58" who="Song Chi-Yul"> <unique ans="n"/>THIRD, PROVE YOUR FAITH.</bubble>
-            <bubble type="speech" spNum="59" who="Ju-Hee"> <unique ans="n"/>THE EYEBALL JUST MOVED... IT WAS LOOKING AT US...</bubble>
+            <bubble type="speech" spNum="59" who="Lee Ju-Hee"> <unique ans="n"/>THE EYEBALL JUST MOVED... IT WAS LOOKING AT US...</bubble>
             <bubble type="speech" spNum="60" who="Sung Jin-Woo"> <unique ans="n"/>HUH? RIGHT... YOU MUST BE MISTAKEN...</bubble>
             <bubble type="thought" thtNum="2" who="Sung Jin-Woo"> <unique ans="n"/>WAIT!</bubble>
             <bubble type="thought" thtNum="3" who="Sung Jin-Woo"> <unique ans="n"/>WHAT... THIS FEELING...</bubble>
@@ -128,7 +128,7 @@
         <pageBrk/>
         <page pageNum="15">
             <bubble type="thought" thtNum="5" who="Sung Jin-Woo"> <unique ans="n"/>WAIT...</bubble>
-            <bubble type="speech" spNum="73" who="Ju-Hee"> <unique ans="n"/>TH-THERE... THE EYE-BALL...</bubble>
+            <bubble type="speech" spNum="73" who="Lee Ju-Hee"> <unique ans="n"/>TH-THERE... THE EYE-BALL...</bubble>
             <bubble type="thought" thtNum="6" who="Sung Jin-Woo"> <unique ans="n"/>IF THAT WAS REALLY TRUE...</bubble>
             <bubble type="speech" spNum="74" who="Sung Jin-Woo"> <unique ans="n"/>AH...</bubble>
         </page>

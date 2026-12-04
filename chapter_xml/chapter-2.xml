@@ -18,14 +18,14 @@
         <pageBrk/>
         <page pageNum="2">
             <bubble type="speech" spNum="7" who="Worker"> <unique ans="n"/>A D-RANK DUNGEON... WELL, DON'T THINK ANYTHING'S GONNA HAPPEN. LET'S GO!</bubble>
-            <bubble type="speech" spNum="8" who="Ju-Hee"> <unique ans="y" uniNum="3"/>JIN-WOO, WHY ARE YOU SO ADAMANT ON WORKING AS A HUNTER?</bubble>
-            <bubble type="speech" spNum="9" who="Ju-Hee"> <unique ans="n"/>FIGHTING LIKE THIS WILL ONLY BRING EVEN MORE RISKS!</bubble>
+            <bubble type="speech" spNum="8" who="Lee Ju-Hee"> <unique ans="y" uniNum="3"/>JIN-WOO, WHY ARE YOU SO ADAMANT ON WORKING AS A HUNTER?</bubble>
+            <bubble type="speech" spNum="9" who="Lee Ju-Hee"> <unique ans="n"/>FIGHTING LIKE THIS WILL ONLY BRING EVEN MORE RISKS!</bubble>
             <bubble type="speech" spNum="10" who="Sung Jin-Woo"> <unique ans="y" uniNum="4"/>SORRY...</bubble>
-            <bubble type="speech" spNum="11" who="Ju-Hee"> <unique ans="n"/>I'M NOT SAYING THIS FOR AN APOLOGY! I'M JUST WORRIED!</bubble>
+            <bubble type="speech" spNum="11" who="Lee Ju-Hee"> <unique ans="n"/>I'M NOT SAYING THIS FOR AN APOLOGY! I'M JUST WORRIED!</bubble>
         </page>
         <pageBrk/>
         <page pageNum="3">
-            <bubble type="thought" thtNum="1" who="Ju-Hee"> <unique ans="n"/>AT LEAST THIS RAID IS ALMOST OVER.</bubble>
+            <bubble type="thought" thtNum="1" who="Lee Ju-Hee"> <unique ans="n"/>AT LEAST THIS RAID IS ALMOST OVER.</bubble>
         </page>
         <pageBrk/>
         <page pageNum="4">
@@ -33,16 +33,16 @@
             <bubble type="speech" spNum="13" who="Kim Sang-Shik"> <unique ans="y" uniNum="6"/>MR. BAK, YOU'RE NOT DEAD YET, HUH?</bubble>
             <bubble type="speech" spNum="14" who="Bak"> <unique ans="y" uniNum="7"/>HA, THIS IS A PIECE OF CAKE.</bubble>
             <bubble type="speech" spNum="15" who="Sung Jin-Woo"> <unique ans="n"/>......</bubble>
-            <bubble type="thought" spNum="16" who="Ju-Hee"> <unique ans="n"/>JIN-WOO, DO YOU HAVE A REASON...</bubble>
+            <bubble type="thought" spNum="16" who="Lee Ju-Hee"> <unique ans="n"/>JIN-WOO, DO YOU HAVE A REASON...</bubble>
         </page>
         <pageBrk/>
         <page pageNum="5">
-            <bubble type="speech" spNum="17" who="Ju-Hee"> <unique ans="n"/>TO NOT QUIT BEING A HUNTER?</bubble>
+            <bubble type="speech" spNum="17" who="Lee Ju-Hee"> <unique ans="n"/>TO NOT QUIT BEING A HUNTER?</bubble>
             <bubble type="speech" spNum="18" who="Sung Jin-Woo"> <unique ans="n"/>I'M JUST A HUNTER FOR FUN. IF I DON'T DO THIS, I MIGHT ACTUALLY DIE FROM BOREDOM!</bubble>
             <bubble type="thought" thtNum="2" who="Sung Jin-Woo"> <unique ans="n"/>TELLING HER PERSONAL REASONS WILL MAKE ME EVEN MORE EMBARRASSED...</bubble>
-            <bubble type="speech" spNum="19" who="Ju-Hee"> <unique ans="n"/>LOOKS LIKE HAVING "FUN" TWO TIMES WILL SEND YOU RAIDING IN THE AFTERLIFE.</bubble>
+            <bubble type="speech" spNum="19" who="Lee Ju-Hee"> <unique ans="n"/>LOOKS LIKE HAVING "FUN" TWO TIMES WILL SEND YOU RAIDING IN THE AFTERLIFE.</bubble>
             <bubble type="speech" spNum="20" who="Sung Jin-Woo"> <unique ans="n"/>PPFFFTACT</bubble>
-            <bubble type="speech" spNum="21" who="Ju-Hee"> <unique ans="n"/>DON'T LAUGH! YOU'LL OPEN UP YOUR WOUND!!</bubble>
+            <bubble type="speech" spNum="21" who="Lee Ju-Hee"> <unique ans="n"/>DON'T LAUGH! YOU'LL OPEN UP YOUR WOUND!!</bubble>
             <bubble type="speech" spNum="22" who="Others"> <unique ans="n"/>YEAH YEAH...</bubble>
             <bubble type="speech" spNum="23" who="Song Chi-Yul"> <unique ans="n"/>THIS IS WHAT YOU GET AFTER KILLING A MONSTER — THE MAGICAL CORE.</bubble>
         </page>
@@ -80,7 +80,7 @@
             <bubble type="speech" spNum="36" who="Others"> <unique ans="n"/>I VOTE TO GO.</bubble>
             <bubble type="speech" spNum="37" who="Others"> <unique ans="n"/>I SAY NO.</bubble>
             <bubble type="speech" spNum="38" who="Others"> <unique ans="n"/>LET'S FIGHT.</bubble>
-            <bubble type="speech" spNum="39" who="Ju-Hee"> <unique ans="n"/>SORRY, BUT I DON'T WANT TO GO.</bubble>
+            <bubble type="speech" spNum="39" who="Lee Ju-Hee"> <unique ans="n"/>SORRY, BUT I DON'T WANT TO GO.</bubble>
             <bubble type="speech" spNum="40" who="Song Chi-Yul"> <unique ans="n"/>IT'S 8:8 SO FAR, HUH?</bubble>
             <bubble type="speech" spNum="41" who="Song Chi-Yul"> <unique ans="n"/>HOW ABOUT MR. SUNG?</bubble>
             <caption type="information">EVERYTHING DEPENDED ON SUNG'S VOTE.</caption>
