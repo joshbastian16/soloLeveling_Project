@@ -84,10 +84,27 @@
         <!-- vertex i (0-based) at θ = -π/2 + 2π·i/n, starting at 12 o'clock, going clockwise -->
         <xsl:variable name="nodes" as="element(node)*">
             <xsl:for-each select="$speakers">
-                <xsl:variable name="theta" select="-math:pi() div 2 + 2 * math:pi() * (position() - 1) div $n"/>
+                
+                <xsl:variable name="theta"
+                    select="-math:pi() div 2 + 2 * math:pi() * (position() - 1) div $n"/>
+                
+                <!-- Calculate the character's position on the purple color scale -->
+                <xsl:variable name="colorProgress" as="xs:double"
+                    select="if ($maxCount gt 1)
+                    then (xs:double(@count) - 1) div ($maxCount - 1)
+                    else 0"/>
+                
                 <node name="{@name}" key="{@key}" count="{@count}" theta="{$theta}"
                     r="{round(max(($minR, $maxR * math:sqrt(xs:double(@count) div $maxCount))), 2)}"
-                    x="{round($ringR * math:cos($theta), 2)}" y="{round($ringR * math:sin($theta), 2)}"/>
+                    color="{if ($maxCount = 1) then '#42136F'
+                    else if (xs:double(@count) div $maxCount le 0.2) then '#E6D9F5'
+                    else if (xs:double(@count) div $maxCount le 0.4) then '#C5A5E8'
+                    else if (xs:double(@count) div $maxCount le 0.6) then '#9865CF'
+                    else if (xs:double(@count) div $maxCount le 0.8) then '#7136AE'
+                    else '#42136F'}"
+                    x="{round($ringR * math:cos($theta), 2)}"
+                    y="{round($ringR * math:sin($theta), 2)}"/>
+                
             </xsl:for-each>
         </xsl:variable>
 
@@ -129,7 +146,7 @@
                     <xsl:variable name="theta" select="xs:double(@theta)"/>
                     <xsl:variable name="cos" select="math:cos($theta)"/>
                     <xsl:variable name="push" select="$ringR + xs:double(@r) + 10"/>
-                    <circle cx="{@x}" cy="{@y}" r="{@r}" fill="#d9822b" stroke="white" stroke-width="2">
+                    <circle cx="{@x}" cy="{@y}" r="{@r}" fill="{@color}" stroke="white" stroke-width="2">
                         <title><xsl:value-of select="@name || ': ' || @count"/></title>
                     </circle>
                     <text font-size="14"
