@@ -1,11 +1,12 @@
 start = chapter
 
-chapter = element chapter {num, title, author, illustrator, body}
+chapter = element chapter {num, title, encoders, author, illustrator, body}
 num = attribute num {xsd:int}
 
 title = element title{text}
 author = element author {text}
 illustrator = element illustrator {text}
+encoders = element encoders {"Bo Yuan and Joshua Bastian"}
 
 body = element body {(page | pageBrk)+}
 page = element page {(pageNum|caption|bubble|systemMsg)+, empty}

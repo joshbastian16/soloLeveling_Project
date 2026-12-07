@@ -2,6 +2,7 @@
 <?xml-model href="projectSchema.rnc" type="application/relax-ng-compact-syntax"?>
 <chapter num="43">
     <title>Solo Leveling</title>
+    <encoders>Bo Yuan and Joshua Bastian</encoders>
     <author>Chugong</author>
     <illustrator>Jang Sung-Rak</illustrator>
     <body>
