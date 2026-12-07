@@ -1,44 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xsl:stylesheet version="3.0"
     xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
-    
-    <!-- PART 1: Set the output format to HTML -->
     <xsl:output method="html" indent="yes"/>
-    
-    
-    <!-- PART 2: Collect all XML files in the chapter_xml folder -->
+
     <xsl:variable name="chapters"
         select="collection('chapter_xml?select=*.xml')"/>
-    
-    
-    <!-- PART 3: Collect characters whose unique element has ans="y" -->
-    <!-- Retrieve the who attribute from their parent bubble -->
-    <!-- Use distinct-values within each chapter to avoid double counting -->
-    
     <xsl:variable name="speakers"
         select="for $chapter in $chapters
         return distinct-values(
         $chapter//unique[@ans = 'y']/parent::bubble/@who
         )"/>
-    
-    
-    <!-- PART 4: Collect all distinct character names across 45 chapters -->
     <xsl:variable name="characters"
         select="distinct-values($speakers)"/>
-    
-    
-    <!-- PART 5: Define the colors for the five bars -->
     <xsl:variable name="colors"
         select="('blue', 'green', 'red', 'orange', 'purple')"/>
-    
-    
-    <!-- PART 6: Find the highest chapter appearance count -->
     <xsl:variable name="maxCount"
         select="max(
         for $c in $characters
         return count($speakers[. = $c])
         )"/>
-    <!-- test for varibles-->
     
     <xsl:variable name="thoughtCounts"
         select="for $chapter in $chapters
@@ -68,8 +48,6 @@
     <xsl:variable name="averagePages" select="ceiling($sumPages div 45)"/>
     
     <xsl:variable name="averageCharacters" select="ceiling(count($characters) div 45)"/>
-    <!-- test -->
-    <!-- PART 7: Generate the HTML document -->
     <xsl:template match="/">
         <html>
             <head>
@@ -144,29 +122,13 @@
                         </table>
                         </div>
                     </div>
-                
-                
-                <!-- PART 8: Create the SVG canvas -->
                 <svg xmlns="http://www.w3.org/2000/svg"
                     width="900"
                     height="650"
                     viewBox="0 0 900 650">
-                    
-                    
-                    <!-- PART 9: Display the graph title -->
-                    <text x="450" y="30"
-                        fill="black"
-                        text-anchor="middle"
-                        font-size="28">
-                        
-                        Top 5 Characters by Chapter Appearances
-                        
-                    </text>
-                    
-                    
-                    <!-- PART 10: Draw the graph borders -->
-                    
-                    <!-- Left border -->
+
+                    <text x="450" y="30" fill="black" text-anchor="middle" font-size="28">Top 5 Characters by Chapter Appearances</text>
+
                     <line x1="5" y1="40"
                         x2="5" y2="540"
                         stroke="black" stroke-width="5"/>
@@ -186,21 +148,9 @@
                         x2="895" y2="540"
                         stroke="black" stroke-width="5"/>
                     
-                    
-                    <!-- PART 11: Loop through all distinct characters -->
                     <xsl:for-each select="$characters">
-                        
-                        <!-- Sort by number of chapter appearances -->
-                        <xsl:sort
-                            select="count($speakers[. = current()])"
-                            data-type="number"
-                            order="descending"/>
-                        
-                        <!-- Sort alphabetically if counts are equal -->
+                        <xsl:sort select="count($speakers[. = current()])" data-type="number" order="descending"/>
                         <xsl:sort select="." order="ascending"/>
-                        
-                        
-                        <!-- PART 12: Only process the top five characters -->
                         <xsl:if test="position() le 5">
                             
                             <!-- Get the character's rank -->
@@ -214,10 +164,7 @@
                             <!-- Count how many chapters contain this character -->
                             <xsl:variable name="count"
                                 select="count($speakers[. = $character])"/>
-                            
-                            
-                            <!-- PART 13: Calculate SVG bar dimensions -->
-                            
+
                             <!-- Calculate proportional bar height -->
                             <xsl:variable name="height"
                                 select="$count div $maxCount * 450"/>
@@ -229,56 +176,18 @@
                             <!-- Calculate vertical position -->
                             <xsl:variable name="y"
                                 select="540 - $height"/>
-                            
-                            
-                            <!-- PART 14: Draw the SVG bar -->
-                            <rect
-                                x="{$x}"
-                                y="{$y}"
-                                width="100"
-                                height="{$height}"
-                                fill="{$colors[$rank]}"/>
-                            
-                            
-                            <!-- PART 15: Display the character name -->
-                            <text
-                                x="{$x + 50}"
-                                y="570"
-                                fill="black"
-                                text-anchor="middle"
-                                font-size="16">
-                                
+
+                            <rect x="{$x}" y="{$y}" width="100" height="{$height}" fill="{$colors[$rank]}"/>
+
+                            <text x="{$x + 50}" y="570"  fill="black"  text-anchor="middle" font-size="16"> 
                                 <xsl:value-of select="$character"/>
-                                
                             </text>
-                            
-                            
-                            <!-- PART 16: Display the chapter appearance count -->
-                            <text
-                                x="{$x + 50}"
-                                y="{$y - 10}"
-                                fill="black"
-                                text-anchor="middle"
-                                font-size="20">
-                                
+                            <text x="{$x + 50}" y="{$y - 10}" fill="black" text-anchor="middle" font-size="20">
                                 <xsl:value-of select="$count"/>
-                                
-                            </text>
-                            
+                            </text>                 
                         </xsl:if>
-                        
                     </xsl:for-each>
-                    
-                    
-                    <!-- PART 17: Display the X-axis description -->
-                    <text x="450" y="620"
-                        text-anchor="middle"
-                        font-size="20">
-                        
-                        Characters
-                        
-                    </text>
-                    
+                    <text x="450" y="620" text-anchor="middle" font-size="20">Characters</text>
                 </svg>
                 </div>
             </body>

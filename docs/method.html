@@ -1,13 +1,19 @@
+
 <!DOCTYPE html>
 <html>
     <head>
+        <meta charset="UTF-8">
         <title>Method</title>
         <link rel="stylesheet" type="text/css" href="formatWebsite.css" />
         <link rel="icon" href="images/icon.jpg"/>
     </head>
     <body>
         <nav class="navbar">
-            <a href="index.html"><img src="images/SL_HomePic.jpg" alt="This is the image go to home page" width="100" height="50"/></a>
+            <a href="index.html">
+                <img src="images/SL_HomePic.jpg"
+                    alt="Go to home page"
+                    width="100" height="50"/>
+            </a>
             <ul class="menu">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="method.html">Method</a></li>
@@ -16,9 +22,53 @@
                 <li><a href="chapterNetworks.html">Chapter Networks</a></li>
             </ul>
         </nav>
+        
         <div class="container">
             <h1 class="center large-text-body">Method</h1>
             <h2>XSLT</h2>
+            
+            <section class="border">
+                <h3>Chapter Transformation</h3>
+                <p class="small-text-body">
+                We used XSLT to transform our 45 chapter XML files
+                into individual HTML pages. In chaptersTrans.xsl,
+                we created templates to display different types of
+                text, including speech bubbles, thought bubbles,
+                captions, and system messages. We also used XPath
+                to count the number of pages, speech bubbles,
+                thought bubbles, and unique character appearances
+                in each chapter. These counts are displayed in a
+                statistics table at the bottom of each chapter.
+                The XSLT also generates previous and next chapter
+                links to make it easier for readers to navigate
+                through the story.
+                </p>
+                <figure>
+                    <img src="images/XSLT_ChapterTrans_Workflow.png" alt="XSLT process for the chapter xml to html"/>
+                </figure>
+            </section>
+            
+            <section class="border">
+                <h3>Data Collection</h3>
+                <p class="small-text-body">
+                We used Data-XSLT.xsl to collect and analyze data
+                from all 45 chapter XML files. Using the collection()
+                function and XPath, we gathered information such as
+                the number of speech bubbles, thought bubbles,
+                pages, and unique characters. We then used XSLT
+                functions like count(), sum(), and distinct-values()
+                to calculate totals and averages across the chapters.
+                We also counted how many chapters each character
+                appeared in, sorted the results, and used SVG to
+                create a bar chart showing the top five characters.
+                All of these results are displayed on our data.html
+                page to help readers better understand the patterns
+                in Solo Leveling.</p>
+                <figure>
+                    <img src="images/XSLT_DataTrans_Workflow.png" alt="XSLT process for the chapter xml to html"/>
+                </figure>
+            </section>
+            
         </div>
     </body>
 </html>

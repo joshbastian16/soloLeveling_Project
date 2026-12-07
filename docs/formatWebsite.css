@@ -169,7 +169,23 @@ body {
 .bold-text{
     font-weight: bold;
 }
+.border figure {
+    margin: 20px auto;
+    text-align: center;
+}
 
+.border figure img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+.border {
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+}
 /* Data table layout */
 .side-by-side {
     display: flex;
