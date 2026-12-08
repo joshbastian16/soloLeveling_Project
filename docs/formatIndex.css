@@ -75,3 +75,6 @@ body {
 .small-text-body {
     font-size: 20px;
 }
+.italic {
+    font-style: italic;
+}
